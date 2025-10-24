@@ -1,0 +1,145 @@
+@font-face {
+    font-family: 'mont';
+    src:url('../font/mont.woff') format('woff');
+}
+
+body{
+    font-family: mont, arial;
+    background-color: black;
+    color: yellow;
+}
+
+a{
+    color: yellow;
+    text-decoration: none;
+}
+
+.header{
+    width: 80%;
+    height: 100px;
+    margin: 30px auto 0;
+    text-align: center;
+    font-size: 500%;
+}
+
+.memoCon{
+/*    background-color: hotpink;
+*/    width: 100%;
+    margin: 0px auto;
+}
+
+.thumbs{
+    margin-top: 60px;
+    margin-left: 50px;
+    margin-right: 50px;
+    width: 200px;
+    border-radius: 30%;
+    transition: .3s;
+    box-sizing: border-box;
+}
+
+.lst:hover .thumbs{
+    width: 220px;
+    margin: 30px 40px 0;
+}
+
+.thumbs, span{
+    position: relative;
+}
+
+
+.lst{
+    display: inline-block;
+}
+
+p{
+    width: 300px;
+    margin-top: 10px;
+    transition: .3s;
+    font-size: 20px;
+    text-align: center;
+
+}
+
+ul{
+    text-align: center;
+}
+
+/*Overlay*/
+.overlay{
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, 0);
+    position: fixed;
+    text-align: center;
+    top: -99;
+    z-index: 9999;
+    transition: 0s;
+}
+
+.overlay:target{
+    width: auto;
+    height: auto;
+    background-color: rgba(0, 0, 0, 0.9);
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    padding: 100px;
+    transition: 0.5s;
+
+}
+
+.overlay img{
+    max-height: 100%;
+    max-width: 100%;
+    opacity: 0%;
+    transition: .5s .2s;
+}
+
+.overlay:target img{
+    opacity: 100%;
+}
+
+.close{
+    width: 0;
+    height: 0;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0);
+    display: block;
+
+    transition: 0s;
+}
+
+.overlay:target .close{
+    width: auto;
+    height: auto;
+    font-size: 20px;
+    color: yellow;
+    margin-top: 20px;
+    transition: 0.5s;
+}
+
+.next img{
+    width: 35px;
+}
+
+.next{
+    position: relative;
+    top: -50%;
+    left: 5%;
+    bottom: 0;
+}
+
+.slm img{
+    width: 35px;
+}
+
+.slm{
+    position: relative;
+    top: -50%;
+    right: 5%;
+    bottom: 0;
+}
+
